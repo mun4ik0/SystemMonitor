@@ -4,12 +4,12 @@ A lightweight desktop application for monitoring system resource usage in real t
 
 ## Features
 
-- **CPU Monitoring** — displays current CPU usage.
-- **RAM Monitoring** — displays current memory usage.
-- **Disk Monitoring** — displays used, total, and free disk space.
-- **Automatic Updates** — refreshes system information every second.
-- **Visual Indicators** — progress bars change color depending on resource usage.
-- **Custom Styling** — interface styled using Qt Style Sheets (QSS).
+- **CPU Monitoring** - displays current CPU usage.
+- **RAM Monitoring** - displays current memory usage.
+- **Disk Monitoring** - displays used, total, and free disk space.
+- **Automatic Updates** - refreshes system information every second.
+- **Visual Indicators** - progress bars change color depending on resource usage.
+- **Custom Styling** - interface styled using Qt Style Sheets (QSS).
 
 ## Technologies
 
@@ -43,14 +43,14 @@ A lightweight desktop application for monitoring system resource usage in real t
 Run the application:
 
 ```bash
-python main.py
+python main.pyw
 ```
 
 ## Project Structure
 
 ```text
 SystemMonitor/
-├── main.py
+├── main.pyw
 ├── ui/
 │   └── gui.py
 ├── utils/
@@ -108,14 +108,14 @@ SystemMonitor/
 Запустите приложение командой:
 
 ```bash
-python main.py
+python main.pyw
 ```
 
 ## Структура проекта
 
 ```text
 SystemMonitor/
-├── main.py
+├── main.pyw
 ├── ui/
 │   └── gui.py
 ├── utils/
