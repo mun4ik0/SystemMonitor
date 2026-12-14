@@ -1,0 +1,40 @@
+QWidget{
+    color: #cdd6f4;
+}
+QMainWindow {
+    background-color: #18181b;
+}
+QFrame#StateCard {
+    background-color: #27272a;
+    border-radius: 10px;
+    padding: 8px;
+}
+QLabel#CardTitle {
+    color: #f4f4f5;
+    font-size: 14px;
+    font-weight: bold;
+}
+QLabel#CardValue {
+    color: #a1a1aa;
+    font-size: 13px;
+}
+QProgressBar {
+    background-color: #3f3f46;
+    border: none;
+    border-radius: 4px;
+    height: 8px;
+    text-align: center;
+    font-weight: 600;
+}
+QProgressBar::chunk {
+    border-radius: 4px;
+}
+QProgressBar[state="normal"]::chunk {
+    background-color: #22c55e;
+}
+QProgressBar[state="warning"]::chunk {
+    background-color: #eab308;
+}
+QProgressBar[state="danger"]::chunk {
+    background-color: #ef4444;
+}
